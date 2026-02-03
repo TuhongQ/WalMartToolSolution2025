@@ -1,0 +1,56 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Insiders\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(534,5): warning MSB8004: Output 目录未以斜杠结尾。  此生成实例将添加斜杠，因为必须有这个斜杠才能正确计算 Output 目录。
+  pch.cpp
+  INIParser.cpp
+  MtkBase.cpp
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.h(244,16): warning C4091: “typedef ”: 没有声明变量时忽略“DataParam”的左侧
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(1102,19): warning C4101: “cnf”: 未引用的局部变量
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(1139,19): warning C4101: “cnf”: 未引用的局部变量
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(1177,19): warning C4101: “cnf”: 未引用的局部变量
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(1215,19): warning C4101: “cnf”: 未引用的局部变量
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(1664,1): warning C4102: “_end”: 未引用的标签
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(2836,8): warning C4101: “pFuncName”: 未引用的局部变量
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(3418,1): warning C4102: “End”: 未引用的标签
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(3540,1): warning C4102: “End”: 未引用的标签
+  (编译源文件“/MtkBase.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(3699,1): warning C4102: “Err”: 未引用的标签
+  (编译源文件“/MtkBase.cpp”)
+  
+  TestManage.cpp
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.h(244,16): warning C4091: “typedef ”: 没有声明变量时忽略“DataParam”的左侧
+  (编译源文件“/TestManage.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\TestManage.cpp(115,23): warning C4018: “>”: 有符号/无符号不匹配
+  (编译源文件“/TestManage.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\TestManage.cpp(764,24): warning C4244: “初始化”: 从“ULONGLONG”转换到“DWORD”，可能丢失数据
+  (编译源文件“/TestManage.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\TestManage.cpp(766,22): warning C4244: “初始化”: 从“ULONGLONG”转换到“DWORD”，可能丢失数据
+  (编译源文件“/TestManage.cpp”)
+  
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\TestManage.cpp(1675,20): warning C4018: “<”: 有符号/无符号不匹配
+  (编译源文件“/TestManage.cpp”)
+  
+  dllmain.cpp
+  正在生成代码...
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(2189,1): warning C4715: “SWBase::EnableModemMeta”: 不是所有的控件路径都返回值
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\TestToolSolution\MtkBase.cpp(395,1): warning C4715: “SWBase::META_Init”: 不是所有的控件路径都返回值
+    正在创建库 ..\..\cw_mc_new_release\tool\MC\BOE_MC.lib 和对象 ..\..\cw_mc_new_release\tool\MC\BOE_MC.exp
+  TestToolSolution.vcxproj -> D:\Project\WalMart\GitHub\cw_mc_new_release\tool\MC\BOE_MC.dll

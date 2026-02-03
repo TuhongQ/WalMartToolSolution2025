@@ -1,0 +1,9 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Insiders\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(534,5): warning MSB8004: Output 目录未以斜杠结尾。  此生成实例将添加斜杠，因为必须有这个斜杠才能正确计算 Output 目录。
+  pch.cpp
+  dllmain.cpp
+  ToolMES.cpp
+  正在生成代码...
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\ToolMES\dllmain.cpp(1,1): warning C4747: 调用托管“_DllMain@12”: 托管代码可能未运行在加载程序锁下，包括 DLL 入口点和从 DLL 入口点访问到的调用
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+    正在创建库 ..\..\cw_mc_new_release\ToolMES.lib 和对象 ..\..\cw_mc_new_release\ToolMES.exp
+  ToolMES.vcxproj -> D:\Project\WalMart\GitHub\cw_mc_new_release\ToolMES.dll

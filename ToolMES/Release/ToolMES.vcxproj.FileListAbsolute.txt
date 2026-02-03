@@ -1,0 +1,2 @@
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\ToolMES\Release\ToolMES.vcxproj.AssemblyReference.cache
+D:\Project\WalMart\GitHub\WalMartToolSolution2025\ToolMES\Release\ToolMES.vcxproj.Up2Date

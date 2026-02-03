@@ -1,0 +1,18 @@
+2026-01-23 19:18:36.944 
+ApdbFilePathD:/Project/WalMart/DB/small/APDB_MT6768_S01__W2534
+AppNameV.W3.CW.E.0.01
+AppRootPathD:/Project/WalMart/cw_mc_new_release
+AppVersionV.W3.CW.E.0.01
+BarcodeTypePSN
+DUTCom13
+FactoryCodeDBG
+FixtureID治具1
+LineNameP01
+MesIsOnlinetrue
+Operator1213211
+ParallelID1
+PcNameThinking_6C:24:08:AE:45:24
+StationNameMC
+VersionListTypeCW
+WorkNameTC452
+2026-01-23 19:18:36.949 ------------------Init-----------------------

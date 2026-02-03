@@ -1,0 +1,92 @@
+﻿  pch.cpp
+  dllmain.cpp
+  ToolMES.cpp
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\msclr\gcroot.h(59,17): error C2653: “System”: 不是类或命名空间名称
+  (编译源文件“/ToolMES.cpp”)
+      C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\msclr\gcroot.h(59,17):
+      模板实例化上下文(最早的实例化上下文)为
+          C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\msclr\gcroot.h(57,27):
+          在编译类模板“gcroot”时
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\msclr\gcroot.h(59,60): error C3646: “GCHandle”: 未知重写说明符
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\msclr\gcroot.h(59,51): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(28,15): error C2653: “System”: 不是类或命名空间名称
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(28,1): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(28,27): error C2143: 语法错误: 缺少“;”(在“*”的前面)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(28,29): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(29,15): error C2653: “System”: 不是类或命名空间名称
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(29,1): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(29,27): error C2143: 语法错误: 缺少“;”(在“*”的前面)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(29,29): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(30,9): error C2653: “System”: 不是类或命名空间名称
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(31,15): error C2653: “System”: 不是类或命名空间名称
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(31,1): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(31,29): error C2143: 语法错误: 缺少“;”(在“*”的前面)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(31,31): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,8): error C7525: 内联变量至少需要 "/std:c++17"
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,8): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,8): error C2040: “__const_Char_ptr”:“int”与“int *”的间接寻址级别不同
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,25): error C2146: 语法错误: 缺少“;”(在标识符“PtrToStringChars”的前面)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,64): error C2146: 语法错误: 缺少“)”(在标识符“s”的前面)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,42): error C4430: 缺少类型说明符 - 假定为 int。注意: C++ 不支持默认 int
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,42): error C2040: “__const_String_handle”:“int”与“int *”的间接寻址级别不同
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,64): error C2146: 语法错误: 缺少“;”(在标识符“s”的前面)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,65): error C2059: 语法错误:“)”
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,67): error C2143: 语法错误: 缺少“;”(在“{”的前面)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\vcclr.h(39,67): error C2447: “{”: 缺少函数标题(是否是老式的形式表?)
+  (编译源文件“/ToolMES.cpp”)
+  
+C:\Program Files\Microsoft Visual Studio\18\Insiders\VC\Tools\MSVC\14.50.35717\include\msclr\marshal.h(19,12): error C1190: 找不到 System::Object，缺少 /clr 选项或缺少标准程序集的导入?
+  (编译源文件“/ToolMES.cpp”)
+  
+  正在生成代码...

@@ -1,0 +1,2105 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly IMSDLL, Version=1.0.*, Culture=固定语言(固定国家/地区): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.ServiceModel, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Runtime.Serialization, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class WcfChannelFactory: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    CreateWCFServiceByURL(String): PrivateScope, Public, Static, HideBySig
+    CreateWCFServiceByURL(String, String): PrivateScope, Public, Static, HideBySig
+Class TSD.WinForm.Common.FA_RemoteServer: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    CallWebApi(TSoure, String): PrivateScope, Public, HideBySig
+    PostDoWork(TSoure, String): PrivateScope, Public, HideBySig
+    WriteLog(String): PrivateScope, Public, Static, HideBySig
+Class TSD.WinForm.Common.FA_ServiceResult: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String code 'get set' : 
+    System.String msg 'get set' : 
+    System.Object data 'get set' : 
+  Methods:
+    get_code(): PrivateScope, Public, HideBySig, SpecialName
+    set_code(String): PrivateScope, Public, HideBySig, SpecialName
+    get_msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_data(): PrivateScope, Public, HideBySig, SpecialName
+    set_data(Object): PrivateScope, Public, HideBySig, SpecialName
+Class TSD.WinForm.Common.RemoteServer: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.Net.CookieContainer cookies : Public, Static
+    System.String token : Public, Static
+    System.DateTime loginTime : Public, Static
+  Methods:
+    CallWebApi(TSoure, String): PrivateScope, Public, HideBySig
+    PostDoWork(TSoure, String): PrivateScope, Public, HideBySig
+    WriteLog(String): PrivateScope, Public, Static, HideBySig
+Class TSD.WinForm.Common.ServiceResult: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    Boolean Success 'get set' : 
+    Int32 ErrorCode 'get set' : 
+    System.Object Data 'get set' : 
+    System.String Msg 'get set' : 
+  Methods:
+    get_Success(): PrivateScope, Public, HideBySig, SpecialName
+    set_Success(Boolean): PrivateScope, Public, HideBySig, SpecialName
+    get_ErrorCode(): PrivateScope, Public, HideBySig, SpecialName
+    set_ErrorCode(Int32): PrivateScope, Public, HideBySig, SpecialName
+    get_Data(): PrivateScope, Public, HideBySig, SpecialName
+    set_Data(Object): PrivateScope, Public, HideBySig, SpecialName
+    get_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+Class BOE_Tool_Test.CommonData: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Fields:
+    System.Collections.Generic.List`1[BOE_Tool_Test.IssueData] lstItemData : Public, Static
+Class BOE_Tool_Test.IssueData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Code 'get set' : 
+    System.String Name 'get set' : 
+  Methods:
+    get_Code(): PrivateScope, Public, HideBySig, SpecialName
+    set_Code(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Name(): PrivateScope, Public, HideBySig, SpecialName
+    set_Name(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.GoogleKey: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String KeyIDS 'get set' : 
+    System.String A_KeyAttestation_G_1 'get set' : 
+    System.String A_KeyAttestation_G_2 'get set' : 
+    System.String A_KeyAttestation_G_3 'get set' : 
+    System.String A_KeyAttestation_G_4 'get set' : 
+    System.String A_KeyAtte_G_Verify 'get set' : 
+  Methods:
+    get_KeyIDS(): PrivateScope, Public, HideBySig, SpecialName
+    set_KeyIDS(String): PrivateScope, Public, HideBySig, SpecialName
+    get_A_KeyAttestation_G_1(): PrivateScope, Public, HideBySig, SpecialName
+    set_A_KeyAttestation_G_1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_A_KeyAttestation_G_2(): PrivateScope, Public, HideBySig, SpecialName
+    set_A_KeyAttestation_G_2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_A_KeyAttestation_G_3(): PrivateScope, Public, HideBySig, SpecialName
+    set_A_KeyAttestation_G_3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_A_KeyAttestation_G_4(): PrivateScope, Public, HideBySig, SpecialName
+    set_A_KeyAttestation_G_4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_A_KeyAtte_G_Verify(): PrivateScope, Public, HideBySig, SpecialName
+    set_A_KeyAtte_G_Verify(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.DeviceKey: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Hw_Device_Certs_1 'get set' : 
+    System.String Hw_Device_Certs_2 'get set' : 
+    System.String Hw_Device_Certs_3 'get set' : 
+    System.String Hw_Device_Certs_4 'get set' : 
+    System.String Hw_Device_Certs_5 'get set' : 
+    System.String Hw_Device_Certs_VD 'get set' : 
+  Methods:
+    get_Hw_Device_Certs_1(): PrivateScope, Public, HideBySig, SpecialName
+    set_Hw_Device_Certs_1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Hw_Device_Certs_2(): PrivateScope, Public, HideBySig, SpecialName
+    set_Hw_Device_Certs_2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Hw_Device_Certs_3(): PrivateScope, Public, HideBySig, SpecialName
+    set_Hw_Device_Certs_3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Hw_Device_Certs_4(): PrivateScope, Public, HideBySig, SpecialName
+    set_Hw_Device_Certs_4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Hw_Device_Certs_5(): PrivateScope, Public, HideBySig, SpecialName
+    set_Hw_Device_Certs_5(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Hw_Device_Certs_VD(): PrivateScope, Public, HideBySig, SpecialName
+    set_Hw_Device_Certs_VD(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.WidevineKey: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String WIDEVINE_KEY_NAME 'get set' : 
+    System.String WIDEVINEDRM_KEY 'get set' : 
+    System.String WIDEVINE_KEY_CRC 'get set' : 
+  Methods:
+    get_WIDEVINE_KEY_NAME(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIDEVINE_KEY_NAME(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIDEVINEDRM_KEY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIDEVINEDRM_KEY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIDEVINE_KEY_CRC(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIDEVINE_KEY_CRC(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ItemData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String key_type 'get set' : 
+    System.String key_qty 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.ValueData] keylist 'get set' : 
+  Methods:
+    get_key_type(): PrivateScope, Public, HideBySig, SpecialName
+    set_key_type(String): PrivateScope, Public, HideBySig, SpecialName
+    get_key_qty(): PrivateScope, Public, HideBySig, SpecialName
+    set_key_qty(String): PrivateScope, Public, HideBySig, SpecialName
+    get_keylist(): PrivateScope, Public, HideBySig, SpecialName
+    set_keylist(List`1): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.LoginInfo: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Properties:
+    System.String Equipment 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String OPID 'get set' : 
+    System.String IMEI_QTY 'get set' : 
+    System.String MEID_QTY 'get set' : 
+    System.String WFMAC_QTY 'get set' : 
+    System.String BTMAC_QTY 'get set' : 
+    System.String MSN_QTY 'get set' : 
+    System.String HARDCODE_QTY 'get set' : 
+    System.String QRCODE_QTY 'get set' : 
+    System.String Model 'get set' : 
+    Boolean IsPrint 'get set' : 
+    System.String PrintTem 'get set' : 
+    System.String PrintTemQty 'get set' : 
+    System.String ItemOP 'get set' : 
+    System.String IMEI1 'get set' : 
+    System.String IMEI2 'get set' : 
+    System.String MSN 'get set' : 
+    System.String MEID 'get set' : 
+    System.String BTMAC 'get set' : 
+    System.String WFMAC1 'get set' : 
+    System.String WFMAC2 'get set' : 
+    System.String ServiceUrl 'get set' : 
+    System.String FA_ApiUrl 'get set' : 
+    System.String LaserServiceUrl 'get set' : 
+    System.String EQPServiceUrl 'get set' : 
+    System.String PrintParam1 'get set' : 
+    System.String PrintParam2 'get set' : 
+    System.String PrintParam3 'get set' : 
+    System.String PrintParam4 'get set' : 
+    System.String PrintParam5 'get set' : 
+    System.String PrintParam6 'get set' : 
+    System.String PrintParam7 'get set' : 
+    System.String PrintParam8 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    Boolean IsWrite 'get set' : 
+    Boolean CheckMemery 'get set' : 
+    System.String APVersion 'get set' : 
+    System.String APName 'get set' : 
+    System.String oUserCode 'get set' : 
+    System.String oResCode 'get set' : 
+    System.String oPassWord 'get set' : 
+    System.String oTask_No 'get set' : 
+    System.String oProductCode 'get set' : 
+    System.String oModel 'get set' : 
+    System.String oTask_Qty 'get set' : 
+    System.String oTask_Info 'get set' : 
+  Methods:
+    get_Equipment(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_Equipment(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_IMEI_QTY(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_IMEI_QTY(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_MEID_QTY(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_MEID_QTY(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_WFMAC_QTY(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_WFMAC_QTY(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_BTMAC_QTY(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_BTMAC_QTY(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_MSN_QTY(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_MSN_QTY(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_HARDCODE_QTY(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_HARDCODE_QTY(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_QRCODE_QTY(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_QRCODE_QTY(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_IsPrint(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_IsPrint(Boolean): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintTem(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintTem(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintTemQty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintTemQty(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_ItemOP(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_ItemOP(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_IMEI1(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_IMEI1(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_IMEI2(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_IMEI2(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_MEID(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_MEID(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_BTMAC(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_BTMAC(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_WFMAC1(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_WFMAC1(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_WFMAC2(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_WFMAC2(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_ServiceUrl(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_ServiceUrl(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_FA_ApiUrl(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_FA_ApiUrl(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_LaserServiceUrl(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_LaserServiceUrl(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_EQPServiceUrl(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_EQPServiceUrl(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam1(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam1(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam2(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam2(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam3(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam3(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam4(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam4(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam5(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam5(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam6(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam6(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam7(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam7(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_PrintParam8(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_PrintParam8(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_IsWrite(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_IsWrite(Boolean): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_CheckMemery(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_CheckMemery(Boolean): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_APVersion(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_APVersion(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_APName(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_APName(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oUserCode(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oUserCode(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oResCode(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oResCode(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oPassWord(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oPassWord(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oTask_No(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oTask_No(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oProductCode(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oProductCode(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oModel(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oModel(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oTask_Qty(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oTask_Qty(String): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_oTask_Info(): PrivateScope, Public, Static, HideBySig, SpecialName
+    set_oTask_Info(String): PrivateScope, Public, Static, HideBySig, SpecialName
+Class IMSDLL.ModelSet: AutoLayout, AnsiClass, Class, Public, Serializable, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String ItemModel 'get set' : 
+  Methods:
+    get_ItemModel(): PrivateScope, Public, HideBySig, SpecialName
+    set_ItemModel(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ReqItemData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String key_type 'get set' : 
+    System.String key_qty 'get set' : 
+    System.String key_reqtype 'get set' : 
+  Methods:
+    get_key_type(): PrivateScope, Public, HideBySig, SpecialName
+    set_key_type(String): PrivateScope, Public, HideBySig, SpecialName
+    get_key_qty(): PrivateScope, Public, HideBySig, SpecialName
+    set_key_qty(String): PrivateScope, Public, HideBySig, SpecialName
+    get_key_reqtype(): PrivateScope, Public, HideBySig, SpecialName
+    set_key_reqtype(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ValueData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String kname 'get set' : 
+    System.String kvalue 'get set' : 
+  Methods:
+    get_kname(): PrivateScope, Public, HideBySig, SpecialName
+    set_kname(String): PrivateScope, Public, HideBySig, SpecialName
+    get_kvalue(): PrivateScope, Public, HideBySig, SpecialName
+    set_kvalue(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.IMSDLL: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Methods:
+    Boe_LoginInfoNew(String&): PrivateScope, Public, HideBySig
+    FA_InitData(String&): PrivateScope, Public, HideBySig
+    WriteLog(String): PrivateScope, Public, Static, HideBySig
+    BOE_Common_In(String, String&, String&): PrivateScope, Public, HideBySig
+    BOE_Common_Out(String, String&, String&): PrivateScope, Public, HideBySig
+    BOE_Data_In(String, String&, String&): PrivateScope, Public, HideBySig
+    BOE_Data_Out(String, String&, String&): PrivateScope, Public, HideBySig
+    BOE_BartenderPrintNew(List`1, Int32, String): PrivateScope, Public, HideBySig
+    BOE_WO_PART(String, String&, String&): PrivateScope, Public, HideBySig
+    FA_Common_In(String, String&, String&): PrivateScope, Public, HideBySig
+    FA_Common_Out(String, String&, String&): PrivateScope, Public, HideBySig
+    FA_Data_In(String, String&, String&): PrivateScope, Public, HideBySig
+    FA_Data_Out(String, String&, String&): PrivateScope, Public, HideBySig
+    LocalSequenceCheck(String, String, String&): PrivateScope, Public, HideBySig
+    SaveDAQ_Data(DAQ_MESInterface): PrivateScope, Public, HideBySig
+    Check_DAQSequence(DAQ_SequenceCheck): PrivateScope, Public, HideBySig
+Class IMSDLL.BOE_COMMON_IN: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String INT_TYPE 'get set' : 
+    System.String TOOLID 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    System.String SN 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String OPID 'get set' : 
+    System.String APName 'get set' : 
+    System.String APVersion 'get set' : 
+    System.String DateTime 'get set' : 
+  Methods:
+    get_INT_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_INT_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOOLID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOOLID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APName(): PrivateScope, Public, HideBySig, SpecialName
+    set_APName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_COMMON_IN_Return: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String SW_Version 'get set' : 
+    System.String WO 'get set' : 
+    System.String Model 'get set' : 
+    System.String RAM 'get set' : 
+    System.String EMMC 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String DateTime 'get set' : 
+    System.String VCOM_BATTERY 'get set' : 
+    System.String V_FORM 'get set' : 
+    System.String TEST_FREE 'get set' : 
+    System.String APVERSION 'get set' : 
+    System.String ANDROID_OS_VERSION 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SW_Version(): PrivateScope, Public, HideBySig, SpecialName
+    set_SW_Version(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WO(): PrivateScope, Public, HideBySig, SpecialName
+    set_WO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RAM(): PrivateScope, Public, HideBySig, SpecialName
+    set_RAM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+    get_VCOM_BATTERY(): PrivateScope, Public, HideBySig, SpecialName
+    set_VCOM_BATTERY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_V_FORM(): PrivateScope, Public, HideBySig, SpecialName
+    set_V_FORM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TEST_FREE(): PrivateScope, Public, HideBySig, SpecialName
+    set_TEST_FREE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ANDROID_OS_VERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_ANDROID_OS_VERSION(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_COMMON_OUT: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String INT_TYPE 'get set' : 
+    System.String TOOLID 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    System.String SN 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String OPID 'get set' : 
+    System.String ERROR_CODE 'get set' : 
+    System.String ERROR_MSG 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String OPTION3 'get set' : 
+    System.String OPTION4 'get set' : 
+    System.String OPTION5 'get set' : 
+    System.String DateTime 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.paradata] ITEMLIST 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.paradata] ListKeyParts 'get set' : 
+  Methods:
+    get_INT_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_INT_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOOLID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOOLID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_MSG(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_MSG(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION3(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION4(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION5(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION5(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ITEMLIST(): PrivateScope, Public, HideBySig, SpecialName
+    set_ITEMLIST(List`1): PrivateScope, Public, HideBySig, SpecialName
+    get_ListKeyParts(): PrivateScope, Public, HideBySig, SpecialName
+    set_ListKeyParts(List`1): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.paradata: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Name 'get set' : 
+    System.String Value 'get set' : 
+  Methods:
+    get_Name(): PrivateScope, Public, HideBySig, SpecialName
+    set_Name(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Value(): PrivateScope, Public, HideBySig, SpecialName
+    set_Value(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_COMMON_OUT_Return: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String RETEST_TIMES 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String DateTime 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RETEST_TIMES(): PrivateScope, Public, HideBySig, SpecialName
+    set_RETEST_TIMES(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_DATA_IN_Step1: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String INT_TYPE 'get set' : 
+    System.String TOOLID 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    System.String SN 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String OPID 'get set' : 
+    System.String APName 'get set' : 
+    System.String APVersion 'get set' : 
+    System.String IMEI 'get set' : 
+    System.String MSN 'get set' : 
+    System.String BMAC 'get set' : 
+    System.String WMAC 'get set' : 
+    System.String MEID 'get set' : 
+    System.String IMEI_QTY 'get set' : 
+    System.String MEID_QTY 'get set' : 
+    System.String WFMAC_QTY 'get set' : 
+    System.String BTMAC_QTY 'get set' : 
+    System.String MSN_QTY 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String OPTION3 'get set' : 
+    System.String OPTION4 'get set' : 
+    System.String OPTION5 'get set' : 
+    System.String OPTION6 'get set' : 
+    System.String OPTION7 'get set' : 
+    System.String OPTION8 'get set' : 
+    System.String TDATETIME 'get set' : 
+    System.String WMT_L1_KEY_QTY 'get set' : 
+    System.String WMT_Google_KEY 'get set' : 
+    System.String WMT_Google_KEY_QTY 'get set' : 
+    System.String widevine_Filename_QTY 'get set' : 
+    System.String WMT_L1_KEY 'get set' : 
+  Methods:
+    get_INT_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_INT_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOOLID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOOLID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APName(): PrivateScope, Public, HideBySig, SpecialName
+    set_APName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BMAC(): PrivateScope, Public, HideBySig, SpecialName
+    set_BMAC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WMAC(): PrivateScope, Public, HideBySig, SpecialName
+    set_WMAC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MEID(): PrivateScope, Public, HideBySig, SpecialName
+    set_MEID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MEID_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_MEID_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WFMAC_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WFMAC_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMAC_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMAC_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION3(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION4(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION5(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION5(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION6(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION6(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION7(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION7(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION8(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION8(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TDATETIME(): PrivateScope, Public, HideBySig, SpecialName
+    set_TDATETIME(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WMT_L1_KEY_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WMT_L1_KEY_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WMT_Google_KEY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WMT_Google_KEY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WMT_Google_KEY_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WMT_Google_KEY_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_widevine_Filename_QTY(): PrivateScope, Public, HideBySig, SpecialName
+    set_widevine_Filename_QTY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WMT_L1_KEY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WMT_L1_KEY(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_DATA_IN_Step2: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String SW_Version 'get set' : 
+    System.String WO 'get set' : 
+    System.String Model 'get set' : 
+    System.String MSN 'get set' : 
+    System.String RAM 'get set' : 
+    System.String EMMC 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String OPTION3 'get set' : 
+    System.String OPTION4 'get set' : 
+    System.String OPTION5 'get set' : 
+    System.String OPTION6 'get set' : 
+    System.String OPTION7 'get set' : 
+    System.String OPTION8 'get set' : 
+    System.String TDATETIME 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.ItemData] ITEMlIST 'get set' : 
+    System.String IMEI01 'get set' : 
+    System.String IMEI02 'get set' : 
+    System.String BTMac 'get set' : 
+    System.String WIFIMac01 'get set' : 
+    System.String WIFIMac02 'get set' : 
+    System.String MEID01 'get set' : 
+    System.String HARDWARE_VERSION 'get set' : 
+    System.String PART_MATERIAL_CODE 'get set' : 
+    System.String WMT_Google_KEY 'get set' : 
+    System.String WMT_L1_KEY 'get set' : 
+    System.String PART_NO 'get set' : 
+    System.String APVERSION 'get set' : 
+    System.String widevine_Filename 'get set' : 
+    System.String ANDROID_OS_VERSION 'get set' : 
+    System.String ROM 'get set' : 
+    System.String widevineCSR 'get set' : 
+    System.String Color 'get set' : 
+    System.String Zone 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SW_Version(): PrivateScope, Public, HideBySig, SpecialName
+    set_SW_Version(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WO(): PrivateScope, Public, HideBySig, SpecialName
+    set_WO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RAM(): PrivateScope, Public, HideBySig, SpecialName
+    set_RAM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION3(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION4(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION5(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION5(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION6(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION6(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION7(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION7(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION8(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION8(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TDATETIME(): PrivateScope, Public, HideBySig, SpecialName
+    set_TDATETIME(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ITEMlIST(): PrivateScope, Public, HideBySig, SpecialName
+    set_ITEMlIST(List`1): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI01(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI01(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI02(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI02(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMac(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMac(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIFIMac01(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIFIMac01(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIFIMac02(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIFIMac02(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MEID01(): PrivateScope, Public, HideBySig, SpecialName
+    set_MEID01(String): PrivateScope, Public, HideBySig, SpecialName
+    get_HARDWARE_VERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_HARDWARE_VERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PART_MATERIAL_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_PART_MATERIAL_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WMT_Google_KEY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WMT_Google_KEY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WMT_L1_KEY(): PrivateScope, Public, HideBySig, SpecialName
+    set_WMT_L1_KEY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PART_NO(): PrivateScope, Public, HideBySig, SpecialName
+    set_PART_NO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_widevine_Filename(): PrivateScope, Public, HideBySig, SpecialName
+    set_widevine_Filename(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ANDROID_OS_VERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_ANDROID_OS_VERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ROM(): PrivateScope, Public, HideBySig, SpecialName
+    set_ROM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_widevineCSR(): PrivateScope, Public, HideBySig, SpecialName
+    set_widevineCSR(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Color(): PrivateScope, Public, HideBySig, SpecialName
+    set_Color(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Zone(): PrivateScope, Public, HideBySig, SpecialName
+    set_Zone(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_DATA_OUT_Dto: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String INT_TYPE 'get set' : 
+    System.String TOOLID 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    System.String SN 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String OPID 'get set' : 
+    System.String ERROR_CODE 'get set' : 
+    System.String ERROR_MSG 'get set' : 
+    System.String DateTime 'get set' : 
+    System.String MSN 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String OPTION3 'get set' : 
+    System.String OPTION4 'get set' : 
+    System.String OPTION5 'get set' : 
+    System.String BTMAC 'get set' : 
+    System.String WIFIMAC 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.ItemData] ITEMlIST 'get set' : 
+  Methods:
+    get_INT_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_INT_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOOLID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOOLID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_MSG(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_MSG(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION3(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION4(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION5(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION5(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMAC(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMAC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIFIMAC(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIFIMAC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ITEMlIST(): PrivateScope, Public, HideBySig, SpecialName
+    set_ITEMlIST(List`1): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_DATA_OUT_Print: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String IsPrint 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.ValueData] PrintData 'get set' : 
+    System.String PrintQty 'get set' : 
+    System.String LabelName 'get set' : 
+    System.String PrintSoft 'get set' : 
+  Methods:
+    get_IsPrint(): PrivateScope, Public, HideBySig, SpecialName
+    set_IsPrint(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PrintData(): PrivateScope, Public, HideBySig, SpecialName
+    set_PrintData(List`1): PrivateScope, Public, HideBySig, SpecialName
+    get_PrintQty(): PrivateScope, Public, HideBySig, SpecialName
+    set_PrintQty(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LabelName(): PrivateScope, Public, HideBySig, SpecialName
+    set_LabelName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PrintSoft(): PrivateScope, Public, HideBySig, SpecialName
+    set_PrintSoft(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_DATA_OUT_Step3: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String INT_TYPE 'get set' : 
+    System.String TOOLID 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    System.String SN 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String OPID 'get set' : 
+    System.String ERROR_CODE 'get set' : 
+    System.String ERROR_MSG 'get set' : 
+    System.String DateTime 'get set' : 
+    System.String MSN 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String OPTION3 'get set' : 
+    System.String OPTION4 'get set' : 
+    System.String OPTION5 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.ItemData] ITEMlIST 'get set' : 
+    System.String Google_CSR 'get set' : 
+    System.String widevineCSR 'get set' : 
+  Methods:
+    get_INT_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_INT_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOOLID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOOLID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_MSG(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_MSG(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION3(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION4(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION5(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION5(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ITEMlIST(): PrivateScope, Public, HideBySig, SpecialName
+    set_ITEMlIST(List`1): PrivateScope, Public, HideBySig, SpecialName
+    get_Google_CSR(): PrivateScope, Public, HideBySig, SpecialName
+    set_Google_CSR(String): PrivateScope, Public, HideBySig, SpecialName
+    get_widevineCSR(): PrivateScope, Public, HideBySig, SpecialName
+    set_widevineCSR(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_DATA_OUT_Step4: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String RETEST_TIMES 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String DateTime 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RETEST_TIMES(): PrivateScope, Public, HideBySig, SpecialName
+    set_RETEST_TIMES(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_KIDODATA_IN_Step1: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String INT_TYPE 'get set' : 
+    System.String TOOLID 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    System.String SN 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String OPID 'get set' : 
+    System.String APName 'get set' : 
+    System.String APVersion 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String OPTION3 'get set' : 
+    System.String OPTION4 'get set' : 
+    System.String OPTION5 'get set' : 
+    System.String OPTION6 'get set' : 
+    System.String OPTION7 'get set' : 
+    System.String OPTION8 'get set' : 
+    System.String TDATETIME 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.ReqItemData] REQITEMlIST 'get set' : 
+  Methods:
+    get_INT_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_INT_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOOLID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOOLID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APName(): PrivateScope, Public, HideBySig, SpecialName
+    set_APName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION3(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION4(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION5(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION5(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION6(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION6(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION7(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION7(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION8(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION8(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TDATETIME(): PrivateScope, Public, HideBySig, SpecialName
+    set_TDATETIME(String): PrivateScope, Public, HideBySig, SpecialName
+    get_REQITEMlIST(): PrivateScope, Public, HideBySig, SpecialName
+    set_REQITEMlIST(List`1): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_LINK_KEY_Req: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String INT_TYPE 'get set' : 
+    System.String TOOLID 'get set' : 
+    System.String SN_TYPE 'get set' : 
+    System.String SN 'get set' : 
+    System.String LINE 'get set' : 
+    System.String STATION 'get set' : 
+    System.String OPID 'get set' : 
+    System.String DateTime 'get set' : 
+    System.String BTMAC 'get set' : 
+    System.String WIFIMAC 'get set' : 
+    System.String Google_CSR 'get set' : 
+  Methods:
+    get_INT_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_INT_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOOLID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOOLID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_TYPE(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_TYPE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LINE(): PrivateScope, Public, HideBySig, SpecialName
+    set_LINE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_STATION(): PrivateScope, Public, HideBySig, SpecialName
+    set_STATION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMAC(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMAC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIFIMAC(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIFIMAC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Google_CSR(): PrivateScope, Public, HideBySig, SpecialName
+    set_Google_CSR(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_LINK_KEY_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String OPTION3 'get set' : 
+    System.String OPTION4 'get set' : 
+    System.String DateTime 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION3(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION3(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION4(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION4(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_MesToKidoData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String IMEI1 'get set' : 
+    System.String IMEI2 'get set' : 
+    System.String MSN 'get set' : 
+    System.String BTMac 'get set' : 
+    System.String MEID 'get set' : 
+    System.String WifiMac1 'get set' : 
+    System.String WifiMac2 'get set' : 
+    System.String HARD_CODE 'get set' : 
+    System.String QR_CODE 'get set' : 
+    System.String TOKEN 'get set' : 
+    System.String EID 'get set' : 
+    System.String VER 'get set' : 
+    System.String Memory 'get set' : 
+    System.String SoftWare 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI1(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI2(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMac(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMac(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MEID(): PrivateScope, Public, HideBySig, SpecialName
+    set_MEID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WifiMac1(): PrivateScope, Public, HideBySig, SpecialName
+    set_WifiMac1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WifiMac2(): PrivateScope, Public, HideBySig, SpecialName
+    set_WifiMac2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_HARD_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_HARD_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_QR_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_QR_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOKEN(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOKEN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EID(): PrivateScope, Public, HideBySig, SpecialName
+    set_EID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_VER(): PrivateScope, Public, HideBySig, SpecialName
+    set_VER(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Memory(): PrivateScope, Public, HideBySig, SpecialName
+    set_Memory(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SoftWare(): PrivateScope, Public, HideBySig, SpecialName
+    set_SoftWare(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.BOE_MesToTDData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String IMEI1 'get set' : 
+    System.String IMEI2 'get set' : 
+    System.String MSN 'get set' : 
+    System.String BTMac 'get set' : 
+    System.String MEID 'get set' : 
+    System.String WifiMac1 'get set' : 
+    System.String WifiMac2 'get set' : 
+    System.String HARD_CODE 'get set' : 
+    System.String QR_CODE 'get set' : 
+    System.String TOKEN 'get set' : 
+    System.String EID 'get set' : 
+    System.String VER 'get set' : 
+    System.String Memory 'get set' : 
+    System.String SoftWare 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI1(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI2(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMac(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMac(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MEID(): PrivateScope, Public, HideBySig, SpecialName
+    set_MEID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WifiMac1(): PrivateScope, Public, HideBySig, SpecialName
+    set_WifiMac1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WifiMac2(): PrivateScope, Public, HideBySig, SpecialName
+    set_WifiMac2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_HARD_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_HARD_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_QR_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_QR_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TOKEN(): PrivateScope, Public, HideBySig, SpecialName
+    set_TOKEN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EID(): PrivateScope, Public, HideBySig, SpecialName
+    set_EID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_VER(): PrivateScope, Public, HideBySig, SpecialName
+    set_VER(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Memory(): PrivateScope, Public, HideBySig, SpecialName
+    set_Memory(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SoftWare(): PrivateScope, Public, HideBySig, SpecialName
+    set_SoftWare(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ETM_Laser_Request: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String TaskID 'get set' : 
+    System.String LineNo 'get set' : 
+    System.String Section 'get set' : 
+    System.String StationNo 'get set' : 
+    System.String LabelType 'get set' : 
+    System.String EQPCode 'get set' : 
+    System.String SN 'get set' : 
+    System.String LADateTime 'get set' : 
+  Methods:
+    get_TaskID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TaskID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LineNo(): PrivateScope, Public, HideBySig, SpecialName
+    set_LineNo(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Section(): PrivateScope, Public, HideBySig, SpecialName
+    set_Section(String): PrivateScope, Public, HideBySig, SpecialName
+    get_StationNo(): PrivateScope, Public, HideBySig, SpecialName
+    set_StationNo(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LabelType(): PrivateScope, Public, HideBySig, SpecialName
+    set_LabelType(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EQPCode(): PrivateScope, Public, HideBySig, SpecialName
+    set_EQPCode(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LADateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_LADateTime(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ETM_Laser_Request_Return: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String TaskID 'get set' : 
+    System.String SN 'get set' : 
+    System.String PartNo 'get set' : 
+    System.String IsOK 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.MSNData] ParamList 'get set' : 
+    System.String Message 'get set' : 
+  Methods:
+    get_TaskID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TaskID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PartNo(): PrivateScope, Public, HideBySig, SpecialName
+    set_PartNo(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IsOK(): PrivateScope, Public, HideBySig, SpecialName
+    set_IsOK(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ParamList(): PrivateScope, Public, HideBySig, SpecialName
+    set_ParamList(List`1): PrivateScope, Public, HideBySig, SpecialName
+    get_Message(): PrivateScope, Public, HideBySig, SpecialName
+    set_Message(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.MSNData: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Pname 'get set' : 
+    System.String Pvalue 'get set' : 
+  Methods:
+    get_Pname(): PrivateScope, Public, HideBySig, SpecialName
+    set_Pname(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Pvalue(): PrivateScope, Public, HideBySig, SpecialName
+    set_Pvalue(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ETM_Laser_TrackOut: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String TaskID 'get set' : 
+    System.String LineNo 'get set' : 
+    System.String Section 'get set' : 
+    System.String StationNo 'get set' : 
+    System.String EQPCode 'get set' : 
+    System.String SN 'get set' : 
+    System.String MSN 'get set' : 
+    System.String PrintResult 'get set' : 
+    System.String ParamList 'get set' : 
+    System.String LADateTime 'get set' : 
+    System.String OPID 'get set' : 
+  Methods:
+    get_TaskID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TaskID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LineNo(): PrivateScope, Public, HideBySig, SpecialName
+    set_LineNo(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Section(): PrivateScope, Public, HideBySig, SpecialName
+    set_Section(String): PrivateScope, Public, HideBySig, SpecialName
+    get_StationNo(): PrivateScope, Public, HideBySig, SpecialName
+    set_StationNo(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EQPCode(): PrivateScope, Public, HideBySig, SpecialName
+    set_EQPCode(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PrintResult(): PrivateScope, Public, HideBySig, SpecialName
+    set_PrintResult(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ParamList(): PrivateScope, Public, HideBySig, SpecialName
+    set_ParamList(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LADateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_LADateTime(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPID(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPID(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ETM_Laser_TrackOut_Return: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String TaskID 'get set' : 
+    System.String SN 'get set' : 
+    System.String Result 'get set' : 
+    System.String Message 'get set' : 
+  Methods:
+    get_TaskID(): PrivateScope, Public, HideBySig, SpecialName
+    set_TaskID(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Result(): PrivateScope, Public, HideBySig, SpecialName
+    set_Result(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Message(): PrivateScope, Public, HideBySig, SpecialName
+    set_Message(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.DAQ_MESInterface: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Barcode 'get set' : 
+    System.String StationId 'get set' : 
+    System.String Line 'get set' : 
+    System.String UserName 'get set' : 
+    System.String PCName 'get set' : 
+    System.String Fixure 'get set' : 
+    System.String AteName 'get set' : 
+    System.String Result 'get set' : 
+    System.String BugCode 'get set' : 
+    System.String ErrorMsg 'get set' : 
+    System.String Model 'get set' : 
+    System.String AllData 'get set' : 
+  Methods:
+    get_Barcode(): PrivateScope, Public, HideBySig, SpecialName
+    set_Barcode(String): PrivateScope, Public, HideBySig, SpecialName
+    get_StationId(): PrivateScope, Public, HideBySig, SpecialName
+    set_StationId(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Line(): PrivateScope, Public, HideBySig, SpecialName
+    set_Line(String): PrivateScope, Public, HideBySig, SpecialName
+    get_UserName(): PrivateScope, Public, HideBySig, SpecialName
+    set_UserName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PCName(): PrivateScope, Public, HideBySig, SpecialName
+    set_PCName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fixure(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fixure(String): PrivateScope, Public, HideBySig, SpecialName
+    get_AteName(): PrivateScope, Public, HideBySig, SpecialName
+    set_AteName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Result(): PrivateScope, Public, HideBySig, SpecialName
+    set_Result(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BugCode(): PrivateScope, Public, HideBySig, SpecialName
+    set_BugCode(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ErrorMsg(): PrivateScope, Public, HideBySig, SpecialName
+    set_ErrorMsg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_AllData(): PrivateScope, Public, HideBySig, SpecialName
+    set_AllData(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Common_In_Req: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String APVersion 'get set' : 
+    System.String BoardId 'get set' : 
+    System.String EMMC_VendorID 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BoardId(): PrivateScope, Public, HideBySig, SpecialName
+    set_BoardId(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC_VendorID(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC_VendorID(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Common_In_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String Model 'get set' : 
+    System.String RAM 'get set' : 
+    System.String EMMC 'get set' : 
+    System.String SW_Version 'get set' : 
+    System.String CPU 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RAM(): PrivateScope, Public, HideBySig, SpecialName
+    set_RAM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SW_Version(): PrivateScope, Public, HideBySig, SpecialName
+    set_SW_Version(String): PrivateScope, Public, HideBySig, SpecialName
+    get_CPU(): PrivateScope, Public, HideBySig, SpecialName
+    set_CPU(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Data_In_Req: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String APVersion 'get set' : 
+    System.String DataType 'get set' : 
+    System.String IMEI 'get set' : 
+    System.String BoardId 'get set' : 
+    System.String EMMC_VendorID 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DataType(): PrivateScope, Public, HideBySig, SpecialName
+    set_DataType(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BoardId(): PrivateScope, Public, HideBySig, SpecialName
+    set_BoardId(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC_VendorID(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC_VendorID(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Data_In_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String Model 'get set' : 
+    System.String RAM 'get set' : 
+    System.String EMMC 'get set' : 
+    System.String CPU 'get set' : 
+    System.String AndroidOSversion 'get set' : 
+    System.String SW_Version 'get set' : 
+    System.String HARDWARE_VERSION 'get set' : 
+    System.String UserVersion 'get set' : 
+    System.String GoogleKeybox 'get set' : 
+    System.String CountryCode 'get set' : 
+    System.String DRMKey 'get set' : 
+    System.String PSN 'get set' : 
+    System.String MSN 'get set' : 
+    System.String GSN 'get set' : 
+    System.String BTMac 'get set' : 
+    System.String WIFIMac01 'get set' : 
+    System.String WIFIMac02 'get set' : 
+    System.String IMEI01 'get set' : 
+    System.String IMEI02 'get set' : 
+    System.String LuckNumber 'get set' : 
+    System.String NetworkType 'get set' : 
+  Methods:
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RAM(): PrivateScope, Public, HideBySig, SpecialName
+    set_RAM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_CPU(): PrivateScope, Public, HideBySig, SpecialName
+    set_CPU(String): PrivateScope, Public, HideBySig, SpecialName
+    get_AndroidOSversion(): PrivateScope, Public, HideBySig, SpecialName
+    set_AndroidOSversion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SW_Version(): PrivateScope, Public, HideBySig, SpecialName
+    set_SW_Version(String): PrivateScope, Public, HideBySig, SpecialName
+    get_HARDWARE_VERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_HARDWARE_VERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_UserVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_UserVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_GoogleKeybox(): PrivateScope, Public, HideBySig, SpecialName
+    set_GoogleKeybox(String): PrivateScope, Public, HideBySig, SpecialName
+    get_CountryCode(): PrivateScope, Public, HideBySig, SpecialName
+    set_CountryCode(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DRMKey(): PrivateScope, Public, HideBySig, SpecialName
+    set_DRMKey(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_PSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_GSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_GSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMac(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMac(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIFIMac01(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIFIMac01(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIFIMac02(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIFIMac02(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI01(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI01(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI02(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI02(String): PrivateScope, Public, HideBySig, SpecialName
+    get_LuckNumber(): PrivateScope, Public, HideBySig, SpecialName
+    set_LuckNumber(String): PrivateScope, Public, HideBySig, SpecialName
+    get_NetworkType(): PrivateScope, Public, HideBySig, SpecialName
+    set_NetworkType(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Data_Out_Req: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String ERROR_CODE 'get set' : 
+    System.String ERROR_MSG 'get set' : 
+    System.String WIFIMAC 'get set' : 
+    System.String BTMac 'get set' : 
+    System.String IMEI 'get set' : 
+    System.String FixName 'get set' : 
+    System.String AteName 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_MSG(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_MSG(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WIFIMAC(): PrivateScope, Public, HideBySig, SpecialName
+    set_WIFIMAC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BTMac(): PrivateScope, Public, HideBySig, SpecialName
+    set_BTMac(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IMEI(): PrivateScope, Public, HideBySig, SpecialName
+    set_IMEI(String): PrivateScope, Public, HideBySig, SpecialName
+    get_FixName(): PrivateScope, Public, HideBySig, SpecialName
+    set_FixName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_AteName(): PrivateScope, Public, HideBySig, SpecialName
+    set_AteName(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Data_Out_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ProductInfo: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SWVersion 'get set' : 
+    System.String HWVersion 'get set' : 
+    System.String Model 'get set' : 
+    System.String Momery 'get set' : 
+    System.String RAM 'get set' : 
+    System.String ROM 'get set' : 
+    System.String CPU 'get set' : 
+    System.String Country_Code 'get set' : 
+    System.String Android_OS_Version 'get set' : 
+    System.String UserVersion 'get set' : 
+    System.String NetworkType 'get set' : 
+  Methods:
+    get_SWVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_SWVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_HWVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_HWVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Momery(): PrivateScope, Public, HideBySig, SpecialName
+    set_Momery(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RAM(): PrivateScope, Public, HideBySig, SpecialName
+    set_RAM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ROM(): PrivateScope, Public, HideBySig, SpecialName
+    set_ROM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_CPU(): PrivateScope, Public, HideBySig, SpecialName
+    set_CPU(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Country_Code(): PrivateScope, Public, HideBySig, SpecialName
+    set_Country_Code(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Android_OS_Version(): PrivateScope, Public, HideBySig, SpecialName
+    set_Android_OS_Version(String): PrivateScope, Public, HideBySig, SpecialName
+    get_UserVersion(): PrivateScope, Public, HideBySig, SpecialName
+    set_UserVersion(String): PrivateScope, Public, HideBySig, SpecialName
+    get_NetworkType(): PrivateScope, Public, HideBySig, SpecialName
+    set_NetworkType(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.ApiResultDto`1[TResult]: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Type parameter: TResult
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(TResult, Boolean, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    TResult Result 'get set' : 
+    Boolean IsSuccess 'get set' : 
+    System.String ErrorInfo 'get set' : 
+  Methods:
+    get_Result(): PrivateScope, Public, HideBySig, SpecialName
+    set_Result(TResult): PrivateScope, Public, HideBySig, SpecialName
+    get_IsSuccess(): PrivateScope, Public, HideBySig, SpecialName
+    set_IsSuccess(Boolean): PrivateScope, Public, HideBySig, SpecialName
+    get_ErrorInfo(): PrivateScope, Public, HideBySig, SpecialName
+    set_ErrorInfo(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.FA_ApiResultDto`1[TResult]: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Type parameter: TResult
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(TResult, System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    TResult Result 'get set' : 
+    System.String code 'get set' : 
+    System.String ErrorInfo 'get set' : 
+  Methods:
+    get_Result(): PrivateScope, Public, HideBySig, SpecialName
+    set_Result(TResult): PrivateScope, Public, HideBySig, SpecialName
+    get_code(): PrivateScope, Public, HideBySig, SpecialName
+    set_code(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ErrorInfo(): PrivateScope, Public, HideBySig, SpecialName
+    set_ErrorInfo(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.IniFile: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String FileName 'get set' : 
+  Methods:
+    get_FileName(): PrivateScope, Public, HideBySig, SpecialName
+    set_FileName(String): PrivateScope, Public, HideBySig, SpecialName
+    ReadInt(String, String, Int32): PrivateScope, Public, HideBySig
+    ReadString(String, String, String): PrivateScope, Public, HideBySig
+    WriteInt(String, String, Int32): PrivateScope, Public, HideBySig
+    WriteString(String, String, String): PrivateScope, Public, HideBySig
+    DeleteSection(String): PrivateScope, Public, HideBySig
+    DeleteAllSection(): PrivateScope, Public, HideBySig
+    IniReadValue(String, String): PrivateScope, Public, HideBySig
+    IniWriteValue(String, String, String): PrivateScope, Public, HideBySig
+Class IMSDLL.Serialization: AutoLayout, AnsiClass, Class, Public, Abstract, Sealed, BeforeFieldInit
+  Methods:
+    JsonToObject(String): PrivateScope, Public, Static, HideBySig
+    ObjectToJSON(T): PrivateScope, Public, Static, HideBySig
+Class IMSDLL.HG.Common_Out_Req: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String ERROR_CODE 'get set' : 
+    System.String ERROR_MSG 'get set' : 
+    System.String FixName 'get set' : 
+    System.String AteName 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.HG.Values] lstKeyParts 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ERROR_MSG(): PrivateScope, Public, HideBySig, SpecialName
+    set_ERROR_MSG(String): PrivateScope, Public, HideBySig, SpecialName
+    get_FixName(): PrivateScope, Public, HideBySig, SpecialName
+    set_FixName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_AteName(): PrivateScope, Public, HideBySig, SpecialName
+    set_AteName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_lstKeyParts(): PrivateScope, Public, HideBySig, SpecialName
+    set_lstKeyParts(List`1): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.HG.Values: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String KeyName 'get set' : 
+    System.String KeyValue 'get set' : 
+  Methods:
+    get_KeyName(): PrivateScope, Public, HideBySig, SpecialName
+    set_KeyName(String): PrivateScope, Public, HideBySig, SpecialName
+    get_KeyValue(): PrivateScope, Public, HideBySig, SpecialName
+    set_KeyValue(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.BOE_UT_IN: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String WO 'get set' : 
+  Methods:
+    get_WO(): PrivateScope, Public, HideBySig, SpecialName
+    set_WO(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.BOE_UT_IN_Return: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String WO 'get set' : 
+    System.String PART 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String MESSAGE 'get set' : 
+  Methods:
+    get_WO(): PrivateScope, Public, HideBySig, SpecialName
+    set_WO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PART(): PrivateScope, Public, HideBySig, SpecialName
+    set_PART(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MESSAGE(): PrivateScope, Public, HideBySig, SpecialName
+    set_MESSAGE(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Data_In: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String station 'get set' : 
+    System.String psn 'get set' : 
+    System.String DeviceNo 'get set' : 
+  Methods:
+    get_station(): PrivateScope, Public, HideBySig, SpecialName
+    set_station(String): PrivateScope, Public, HideBySig, SpecialName
+    get_psn(): PrivateScope, Public, HideBySig, SpecialName
+    set_psn(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DeviceNo(): PrivateScope, Public, HideBySig, SpecialName
+    set_DeviceNo(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Data_In_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    IMSDLL.Model.FA_Data data 'get set' : 
+  Methods:
+    get_data(): PrivateScope, Public, HideBySig, SpecialName
+    set_data(FA_Data): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Data: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String SW_Version 'get set' : 
+    System.String WO 'get set' : 
+    System.String Model 'get set' : 
+    System.String MSN 'get set' : 
+    System.String RAM 'get set' : 
+    System.String EMMC 'get set' : 
+    System.String PSN 'get set' : 
+    System.String PART__MATERIAL_CODE 'get set' : 
+    System.String HARDWARE_VERSION 'get set' : 
+    System.String ROM 'get set' : 
+    System.String VCOM_BATTERY 'get set' : 
+    System.String COUNTRY_CODE 'get set' : 
+    System.String ANDROID_OS_VERSION 'get set' : 
+    System.String V_FORM 'get set' : 
+    System.String SN_LUCKY_NUMBER 'get set' : 
+    System.Collections.Generic.List`1[IMSDLL.ItemData] ITEMlIST 'get set' : 
+    System.String PART_NO 'get set' : 
+    System.String widevineCSR 'get set' : 
+    System.String Color 'get set' : 
+    System.String Zone 'get set' : 
+  Methods:
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SW_Version(): PrivateScope, Public, HideBySig, SpecialName
+    set_SW_Version(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WO(): PrivateScope, Public, HideBySig, SpecialName
+    set_WO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_MSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_MSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RAM(): PrivateScope, Public, HideBySig, SpecialName
+    set_RAM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PSN(): PrivateScope, Public, HideBySig, SpecialName
+    set_PSN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PART__MATERIAL_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_PART__MATERIAL_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_HARDWARE_VERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_HARDWARE_VERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ROM(): PrivateScope, Public, HideBySig, SpecialName
+    set_ROM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_VCOM_BATTERY(): PrivateScope, Public, HideBySig, SpecialName
+    set_VCOM_BATTERY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_COUNTRY_CODE(): PrivateScope, Public, HideBySig, SpecialName
+    set_COUNTRY_CODE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ANDROID_OS_VERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_ANDROID_OS_VERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_V_FORM(): PrivateScope, Public, HideBySig, SpecialName
+    set_V_FORM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN_LUCKY_NUMBER(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN_LUCKY_NUMBER(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ITEMlIST(): PrivateScope, Public, HideBySig, SpecialName
+    set_ITEMlIST(List`1): PrivateScope, Public, HideBySig, SpecialName
+    get_PART_NO(): PrivateScope, Public, HideBySig, SpecialName
+    set_PART_NO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_widevineCSR(): PrivateScope, Public, HideBySig, SpecialName
+    set_widevineCSR(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Color(): PrivateScope, Public, HideBySig, SpecialName
+    set_Color(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Zone(): PrivateScope, Public, HideBySig, SpecialName
+    set_Zone(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Data_Out: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String psn 'get set' : 
+    System.String station 'get set' : 
+    System.String result 'get set' : 
+    System.String line 'get set' : 
+    System.String errorcode 'get set' : 
+    System.String errormsg 'get set' : 
+    System.String Data 'get set' : 
+    System.String Google_CSR 'get set' : 
+    System.String widevineCSR 'get set' : 
+  Methods:
+    get_psn(): PrivateScope, Public, HideBySig, SpecialName
+    set_psn(String): PrivateScope, Public, HideBySig, SpecialName
+    get_station(): PrivateScope, Public, HideBySig, SpecialName
+    set_station(String): PrivateScope, Public, HideBySig, SpecialName
+    get_result(): PrivateScope, Public, HideBySig, SpecialName
+    set_result(String): PrivateScope, Public, HideBySig, SpecialName
+    get_line(): PrivateScope, Public, HideBySig, SpecialName
+    set_line(String): PrivateScope, Public, HideBySig, SpecialName
+    get_errorcode(): PrivateScope, Public, HideBySig, SpecialName
+    set_errorcode(String): PrivateScope, Public, HideBySig, SpecialName
+    get_errormsg(): PrivateScope, Public, HideBySig, SpecialName
+    set_errormsg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Data(): PrivateScope, Public, HideBySig, SpecialName
+    set_Data(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Google_CSR(): PrivateScope, Public, HideBySig, SpecialName
+    set_Google_CSR(String): PrivateScope, Public, HideBySig, SpecialName
+    get_widevineCSR(): PrivateScope, Public, HideBySig, SpecialName
+    set_widevineCSR(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Common_Out: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String psn 'get set' : 
+    System.String station 'get set' : 
+    System.String result 'get set' : 
+    System.String line 'get set' : 
+    System.String errorcode 'get set' : 
+    System.String errormsg 'get set' : 
+    System.String fcam 'get set' : 
+    System.String rcam 'get set' : 
+    System.String BOEData 'get set' : 
+  Methods:
+    get_psn(): PrivateScope, Public, HideBySig, SpecialName
+    set_psn(String): PrivateScope, Public, HideBySig, SpecialName
+    get_station(): PrivateScope, Public, HideBySig, SpecialName
+    set_station(String): PrivateScope, Public, HideBySig, SpecialName
+    get_result(): PrivateScope, Public, HideBySig, SpecialName
+    set_result(String): PrivateScope, Public, HideBySig, SpecialName
+    get_line(): PrivateScope, Public, HideBySig, SpecialName
+    set_line(String): PrivateScope, Public, HideBySig, SpecialName
+    get_errorcode(): PrivateScope, Public, HideBySig, SpecialName
+    set_errorcode(String): PrivateScope, Public, HideBySig, SpecialName
+    get_errormsg(): PrivateScope, Public, HideBySig, SpecialName
+    set_errormsg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_fcam(): PrivateScope, Public, HideBySig, SpecialName
+    set_fcam(String): PrivateScope, Public, HideBySig, SpecialName
+    get_rcam(): PrivateScope, Public, HideBySig, SpecialName
+    set_rcam(String): PrivateScope, Public, HideBySig, SpecialName
+    get_BOEData(): PrivateScope, Public, HideBySig, SpecialName
+    set_BOEData(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Data_Out_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class IMSDLL.Model.FA_Common_Out_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class IMSDLL.Model.FA_Common_In_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    IMSDLL.Model.FA_Data_Ret data 'get set' : 
+  Methods:
+    get_data(): PrivateScope, Public, HideBySig, SpecialName
+    set_data(FA_Data_Ret): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Data_Ret: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String msg 'get set' : 
+    System.String code 'get set' : 
+    System.String SN 'get set' : 
+    System.String RESULT 'get set' : 
+    System.String Fail_Msg 'get set' : 
+    System.String SW_Version 'get set' : 
+    System.String WO 'get set' : 
+    System.String Model 'get set' : 
+    System.String RAM 'get set' : 
+    System.String EMMC 'get set' : 
+    System.String OPTION1 'get set' : 
+    System.String OPTION2 'get set' : 
+    System.String DateTime 'get set' : 
+    System.String VCOM_BATTERY 'get set' : 
+    System.String V_FORM 'get set' : 
+    System.String TEST_FREE 'get set' : 
+    System.String APVERSION 'get set' : 
+    System.String PART_NO 'get set' : 
+    System.String ANDROID_OS_VERSION 'get set' : 
+  Methods:
+    get_msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_code(): PrivateScope, Public, HideBySig, SpecialName
+    set_code(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SN(): PrivateScope, Public, HideBySig, SpecialName
+    set_SN(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RESULT(): PrivateScope, Public, HideBySig, SpecialName
+    set_RESULT(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Fail_Msg(): PrivateScope, Public, HideBySig, SpecialName
+    set_Fail_Msg(String): PrivateScope, Public, HideBySig, SpecialName
+    get_SW_Version(): PrivateScope, Public, HideBySig, SpecialName
+    set_SW_Version(String): PrivateScope, Public, HideBySig, SpecialName
+    get_WO(): PrivateScope, Public, HideBySig, SpecialName
+    set_WO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_RAM(): PrivateScope, Public, HideBySig, SpecialName
+    set_RAM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EMMC(): PrivateScope, Public, HideBySig, SpecialName
+    set_EMMC(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION1(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION1(String): PrivateScope, Public, HideBySig, SpecialName
+    get_OPTION2(): PrivateScope, Public, HideBySig, SpecialName
+    set_OPTION2(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DateTime(): PrivateScope, Public, HideBySig, SpecialName
+    set_DateTime(String): PrivateScope, Public, HideBySig, SpecialName
+    get_VCOM_BATTERY(): PrivateScope, Public, HideBySig, SpecialName
+    set_VCOM_BATTERY(String): PrivateScope, Public, HideBySig, SpecialName
+    get_V_FORM(): PrivateScope, Public, HideBySig, SpecialName
+    set_V_FORM(String): PrivateScope, Public, HideBySig, SpecialName
+    get_TEST_FREE(): PrivateScope, Public, HideBySig, SpecialName
+    set_TEST_FREE(String): PrivateScope, Public, HideBySig, SpecialName
+    get_APVERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_APVERSION(String): PrivateScope, Public, HideBySig, SpecialName
+    get_PART_NO(): PrivateScope, Public, HideBySig, SpecialName
+    set_PART_NO(String): PrivateScope, Public, HideBySig, SpecialName
+    get_ANDROID_OS_VERSION(): PrivateScope, Public, HideBySig, SpecialName
+    set_ANDROID_OS_VERSION(String): PrivateScope, Public, HideBySig, SpecialName
+Class IMSDLL.Model.FA_Common_In: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String station 'get set' : 
+    System.String psn 'get set' : 
+    System.String DeviceNo 'get set' : 
+  Methods:
+    get_station(): PrivateScope, Public, HideBySig, SpecialName
+    set_station(String): PrivateScope, Public, HideBySig, SpecialName
+    get_psn(): PrivateScope, Public, HideBySig, SpecialName
+    set_psn(String): PrivateScope, Public, HideBySig, SpecialName
+    get_DeviceNo(): PrivateScope, Public, HideBySig, SpecialName
+    set_DeviceNo(String): PrivateScope, Public, HideBySig, SpecialName
+Interface IMSDLL.MES_TO_TOOL_216.IMES_TO_TOOL: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract
+  Methods:
+    HelloWcf(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HelloWcfAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_COMMON_IN(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_COMMON_INAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_COMMON_OUT(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_COMMON_OUTAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_DATA_IN(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_DATA_INAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_DATA_OUT(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_DATA_OUTAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_DATA_IN_NEW(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_DATA_IN_NEWAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_BoxInfo_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_BoxInfo_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Common_In(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Common_InAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Common_Out(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Common_OutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Data_In(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Data_InAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Data_Out(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Data_OutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_EqpDataBind(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_EqpDataBindAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_RawMaterialCheck(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_RawMaterialCheckAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_LINK_KEY(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_LINK_KEYAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_Down_Grade(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_Down_GradeAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Preprocess_Out(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Preprocess_OutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_OBA_Out(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_OBA_OutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Packing_Data_Out(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Packing_Data_OutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Packing_Data_In(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HONOR_Packing_Data_InAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Interface IMSDLL.MES_TO_TOOL_216.IMES_TO_TOOLChannel: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract
+  Interfaces:
+    IMSDLL.MES_TO_TOOL_216.IMES_TO_TOOL
+    System.ServiceModel.IClientChannel
+    System.ServiceModel.IContextChannel
+    System.ServiceModel.Channels.IChannel
+    System.ServiceModel.ICommunicationObject
+    System.ServiceModel.IExtensibleObject`1[System.ServiceModel.IContextChannel]
+    System.IDisposable
+Class IMSDLL.MES_TO_TOOL_216.MES_TO_TOOLClient: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.ServiceModel.ClientBase`1[IMSDLL.MES_TO_TOOL_216.IMES_TO_TOOL]
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String, System.ServiceModel.EndpointAddress): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.ServiceModel.Channels.Binding, System.ServiceModel.EndpointAddress): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    IMSDLL.MES_TO_TOOL_216.IMES_TO_TOOL
+  Methods:
+    HelloWcf(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HelloWcfAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_COMMON_IN(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_COMMON_INAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_COMMON_OUT(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_COMMON_OUTAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_DATA_IN(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_DATA_INAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_DATA_OUT(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_DATA_OUTAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_DATA_IN_NEW(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_DATA_IN_NEWAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_BoxInfo_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_BoxInfo_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Common_In(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Common_InAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Common_Out(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Common_OutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Data_In(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Data_InAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Data_Out(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Data_OutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_EqpDataBind(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_EqpDataBindAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_RawMaterialCheck(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_RawMaterialCheckAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_LINK_KEY(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_LINK_KEYAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_Down_Grade(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_Down_GradeAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Preprocess_Out(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Preprocess_OutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_OBA_Out(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_OBA_OutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Packing_Data_Out(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Packing_Data_OutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Packing_Data_In(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HONOR_Packing_Data_InAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+Interface IMSDLL.MES_TO_EQP.IMES_TO_EQP: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract
+  Methods:
+    HelloWcf(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    HelloWcfAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetDbDateTime(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetDbDateTimeAsync(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_Aspect_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_Aspect_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_Aspect_TrackOut(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_Aspect_TrackOutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_IOTest_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_IOTest_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_IOTest_TrackOut(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_IOTest_TrackOutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_NBTest_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_NBTest_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_NBTest_TrackOut(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_NBTest_TrackOutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_OA3_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_OA3_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_OA3_TrackOut(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_OA3_TrackOutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_RunIn_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_RunIn_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_RunIn_TrackOut(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_RunIn_TrackOutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_EQPStatus_Upload(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_EQPStatus_UploadAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_ProdctInfo_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_ProdctInfo_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_TPDL_Request(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_TPDL_RequestAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_TPDL_TrackOut(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    ETM_TPDL_TrackOutAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_WO_PART(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    BOE_WO_PARTAsync(String): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Interface IMSDLL.MES_TO_EQP.IMES_TO_EQPChannel: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract
+  Interfaces:
+    IMSDLL.MES_TO_EQP.IMES_TO_EQP
+    System.ServiceModel.IClientChannel
+    System.ServiceModel.IContextChannel
+    System.ServiceModel.Channels.IChannel
+    System.ServiceModel.ICommunicationObject
+    System.ServiceModel.IExtensibleObject`1[System.ServiceModel.IContextChannel]
+    System.IDisposable
+Class IMSDLL.MES_TO_EQP.MES_TO_EQPClient: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.ServiceModel.ClientBase`1[IMSDLL.MES_TO_EQP.IMES_TO_EQP]
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.String, System.ServiceModel.EndpointAddress): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+    Void .ctor(System.ServiceModel.Channels.Binding, System.ServiceModel.EndpointAddress): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    IMSDLL.MES_TO_EQP.IMES_TO_EQP
+  Methods:
+    HelloWcf(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    HelloWcfAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    GetDbDateTime(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    GetDbDateTimeAsync(): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_Aspect_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_Aspect_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_Aspect_TrackOut(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_Aspect_TrackOutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_IOTest_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_IOTest_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_IOTest_TrackOut(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_IOTest_TrackOutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_NBTest_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_NBTest_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_NBTest_TrackOut(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_NBTest_TrackOutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_OA3_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_OA3_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_OA3_TrackOut(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_OA3_TrackOutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_RunIn_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_RunIn_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_RunIn_TrackOut(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_RunIn_TrackOutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_EQPStatus_Upload(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_EQPStatus_UploadAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_ProdctInfo_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_ProdctInfo_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_TPDL_Request(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_TPDL_RequestAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_TPDL_TrackOut(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    ETM_TPDL_TrackOutAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_WO_PART(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+    BOE_WO_PARTAsync(String): PrivateScope, Public, Final, Virtual, HideBySig, VtableLayoutMask
+Class IMSDLL.Common.DAQ_SequenceCheck: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Properties:
+    System.String Model 'get set' : 
+    System.String StationId 'get set' : 
+    System.String EncryKey 'get set' : 
+    Boolean IsCheck 'get set' : 
+    Boolean IsAbsoluePath 'get set' : 
+    System.String FilePath 'get set' : 
+  Methods:
+    get_Model(): PrivateScope, Public, HideBySig, SpecialName
+    set_Model(String): PrivateScope, Public, HideBySig, SpecialName
+    get_StationId(): PrivateScope, Public, HideBySig, SpecialName
+    set_StationId(String): PrivateScope, Public, HideBySig, SpecialName
+    get_EncryKey(): PrivateScope, Public, HideBySig, SpecialName
+    set_EncryKey(String): PrivateScope, Public, HideBySig, SpecialName
+    get_IsCheck(): PrivateScope, Public, HideBySig, SpecialName
+    set_IsCheck(Boolean): PrivateScope, Public, HideBySig, SpecialName
+    get_IsAbsoluePath(): PrivateScope, Public, HideBySig, SpecialName
+    set_IsAbsoluePath(Boolean): PrivateScope, Public, HideBySig, SpecialName
+    get_FilePath(): PrivateScope, Public, HideBySig, SpecialName
+    set_FilePath(String): PrivateScope, Public, HideBySig, SpecialName
+Interface BarTender.Application: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Interfaces:
+    BarTender.IBtApplication
+    BarTender.IApplicationEvents_Event
+Struct BarTender.BtSaveOptions: AutoLayout, AnsiClass, Class, Public, Sealed
+  :System.Enum
+  Fields:
+    Int32 value__ : Public, SpecialName, RTSpecialName
+    BarTender.BtSaveOptions btPromptSave = 0 : Public, Static, Literal, HasDefault
+    BarTender.BtSaveOptions btDoNotSaveChanges = 1 : Public, Static, Literal, HasDefault
+    BarTender.BtSaveOptions btSaveChanges = 2 : Public, Static, Literal, HasDefault
+Interface BarTender.Format: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Interfaces:
+    BarTender.IBtFormat
+    BarTender.IFormatEvents_Event
+Interface BarTender.Formats: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Interfaces:
+    BarTender.IBtFormats
+    System.Collections.IEnumerable
+Interface BarTender.IApplicationEvents: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+Interface BarTender.IApplicationEvents_Event: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+Interface BarTender.IBtApplication: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Properties:
+    BarTender.Formats Formats 'get ' : 
+  Methods:
+    get_Formats(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    Quit(BtSaveOptions(In, Optional, HasDefault)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Interface BarTender.IBtFormat: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Properties:
+    Int32 IdenticalCopiesOfLabel 'get set' : 
+  Methods:
+    set_IdenticalCopiesOfLabel(Int32(In)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_IdenticalCopiesOfLabel(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    Close(BtSaveOptions(Optional, HasDefault)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    PrintOut(Boolean(In, Optional, HasDefault), Boolean(In, Optional, HasDefault)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    SetNamedSubStringValue(String(In, HasFieldMarshal), String(In, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Interface BarTender.IBtFormats: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Interfaces:
+    System.Collections.IEnumerable
+  Methods:
+    Open(String(In, HasFieldMarshal), Boolean(In, Optional, HasDefault), String(In, Optional, HasDefault, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Interface BarTender.IFormatEvents: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+Interface BarTender.IFormatEvents_Event: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import

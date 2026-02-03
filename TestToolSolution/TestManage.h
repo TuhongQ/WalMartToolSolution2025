@@ -322,11 +322,12 @@ public:
 public:
 	bool retBool = true;
 	bool isRetFalsePostMes = true;
+	string BugCode = "";
+	string ErrorMsg = "";
 	string resultStr = "";
 	string expect = "";
 	string TestMathed = "";
-	string BugCode = "";
-	string ErrorMsg = "";
+	
 	string strSWVersion = "";
 	ResponseData responseData;
 	StationDataStruct StationData;
